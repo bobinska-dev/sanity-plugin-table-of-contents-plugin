@@ -1,7 +1,7 @@
 import { CloseIcon } from '@sanity/icons'
 import { Box, Card, Flex, Text, type CardProps } from '@sanity/ui'
 import { type ElementType, type HTMLProps, type ReactNode } from 'react'
-import { useTranslation } from 'sanity'
+import { useTranslation } from 'sanity/i18n'
 import { styled } from 'styled-components'
 
 import TooltipButton from './TooltipButton'

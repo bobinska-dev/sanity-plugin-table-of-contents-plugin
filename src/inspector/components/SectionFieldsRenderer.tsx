@@ -2,7 +2,6 @@ import { Box, Card, Stack, Text, Tooltip } from '@sanity/ui'
 import { FunctionComponent } from 'react'
 import {
   ArraySchemaType,
-  isArray,
   isPortableTextTextBlock,
   ObjectSchemaType,
   Path,
@@ -10,6 +9,7 @@ import {
   PortableTextBlock,
   PortableTextTextBlock,
 } from 'sanity'
+import { isArray } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 import { capitaliseFirstLetter } from '../../utils/capitaliseFirstLetter'
 import { getNestedIndentation } from '../../utils/getIndentation'

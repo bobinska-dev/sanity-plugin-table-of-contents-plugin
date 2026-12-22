@@ -1,7 +1,7 @@
 import { Card, Stack, Text } from '@sanity/ui'
 import { ComponentType } from 'react'
 import { FieldMember, Path, PortableTextBlock } from 'sanity'
-import { useDocumentPane } from 'sanity/structure'
+import { useDocumentPane } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/structure'
 
 import { TableOfContentsPluginOptions } from '../../tableOfContentsPlugin'
 import FieldRenderer from './FieldRenderer'

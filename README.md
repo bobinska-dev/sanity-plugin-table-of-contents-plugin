@@ -15,18 +15,21 @@ This is a plugin that adds a table of contents inspector to navigate your page b
 
 ## Compatibility
 
-**2.x** targets Sanity Studio 6 and is the `latest` release; **1.x** stays on Sanity 5 as a maintenance line.
+**3.x** supports Sanity Studio 6 (≥ 6.28.0) and 7 and is the `latest` release; **1.x** stays on Sanity 5 as a maintenance line.
 
-| Plugin version | Sanity Studio  | React | Node    |
-| -------------- | -------------- | ----- | ------- |
-| **≥ 2.0.0**    | **6.x**        | 19    | ≥ 22.12 |
-| 1.0.x          | 5.x (≥ 5.11.0) | 19    | ≥ 18    |
+| Plugin version | Sanity Studio              | React | Node    |
+| -------------- | -------------------------- | ----- | ------- |
+| **≥ 3.0.0**    | **6.x (≥ 6.28.0) and 7.x** | 19    | ≥ 22.12 |
+| 2.0.x          | 6.x                        | 19    | ≥ 22.12 |
+| 1.0.x          | 5.x (≥ 5.11.0)             | 19    | ≥ 18    |
 
 > **Why the split?** Sanity Studio 6 requires **React 19** and **Node ≥ 22.12**. A Studio major means a plugin major, so pin the line that matches your Studio:
 >
 > ```sh
-> # Sanity Studio 6
-> npm install sanity-plugin-table-of-contents        # latest (≥ 2.0.0)
+> # Sanity Studio 6 (≥ 6.28.0) or 7
+> npm install sanity-plugin-table-of-contents        # latest (≥ 3.0.0)
+> # Sanity Studio 6 below 6.28.0
+> npm install sanity-plugin-table-of-contents@^2
 > # Sanity Studio 5
 > npm install sanity-plugin-table-of-contents@^1
 > ```

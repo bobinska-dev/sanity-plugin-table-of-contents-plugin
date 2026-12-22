@@ -4,8 +4,11 @@ export default defineConfig({
   dist: 'dist',
   tsconfig: 'tsconfig.dist.json',
 
+  // Adds `displayName` and `componentId` to styled components.
+  styledComponents: true,
+
   // Remove this block to enable strict export validation
-  extract: {
+  tsdoc: {
     rules: {
       'ae-incompatible-release-tags': 'off',
       'ae-internal-missing-underscore': 'off',
