@@ -4,11 +4,11 @@ import {
   ArraySchemaType,
   BaseFormNode,
   FieldMember,
-  isArray,
   Path,
   PortableTextBlock,
   SchemaType,
 } from 'sanity'
+import { isArray } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 import PortableTextRenderer from './PortableTextRenderer'
 import { SectionRenderer } from './SectionRenderer'

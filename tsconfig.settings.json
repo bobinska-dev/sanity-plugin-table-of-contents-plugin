@@ -4,8 +4,8 @@
     "outDir": "./dist",
 
     "target": "esnext",
-    "jsx": "preserve",
-    "module": "preserve",
+    "jsx": "react-jsx",
+    "module": "ESNext",
     "moduleResolution": "bundler",
     "esModuleInterop": true,
     "resolveJsonModule": true,

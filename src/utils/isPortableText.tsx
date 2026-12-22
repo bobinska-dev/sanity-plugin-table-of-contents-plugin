@@ -1,4 +1,5 @@
-import { isRecord, PortableTextObject, PortableTextSpan, PortableTextTextBlock } from 'sanity'
+import { PortableTextObject, PortableTextSpan, PortableTextTextBlock } from 'sanity'
+import { isRecord } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver'
 
 /**
  * Assert that a given portable-text text-block type object

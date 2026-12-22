@@ -1,10 +1,6 @@
 import { UlistIcon } from '@sanity/icons'
-import {
-  defineDocumentInspector,
-  DocumentInspector,
-  DocumentInspectorMenuItem,
-  useTranslation,
-} from 'sanity'
+import { defineDocumentInspector, DocumentInspector, DocumentInspectorMenuItem } from 'sanity'
+import { useTranslation } from 'sanity/i18n'
 
 import { TableOfContentsPluginOptions } from '../tableOfContentsPlugin'
 import TableOfContentsInspector from './components/TableOfContentsInspector'

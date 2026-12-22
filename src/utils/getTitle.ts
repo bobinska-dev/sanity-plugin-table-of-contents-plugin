@@ -1,5 +1,6 @@
 import { toPlainText } from '@portabletext/toolkit'
-import { isArray, isPortableTextTextBlock } from 'sanity'
+import { isPortableTextTextBlock } from 'sanity'
+import { isArray } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 import { isPortableTextNew } from './isPortableText'
 
